@@ -1,9 +1,16 @@
-> src
- >> pages: 최상단 컴포넌트 (Main, Test, Result.jsx) 
- >> containers: main, test, result 
- >> component: main, test, result 
+## 프로젝트 구조 
+- pages: 최상단 컴포넌트 (Main, Test, Result.jsx) 
+- containers: main, test, result 
+- component: main, test, result 
+ TestSelectionInput 폴더 - index.jsx, style.js
 
-API
+## 경로 
+- Main: /
+- Test: /test/:id 
+  url을 입력해도 중간부터 테스트 불가능 
+- Result: /result/:name
+
+## API
 
 type: EI || TF || JP
 
