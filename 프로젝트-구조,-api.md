@@ -6,8 +6,7 @@
 
 ## 경로 
 - Main: /
-- Test: /test/:id 
-  url을 입력해도 중간부터 테스트 불가능 
+- Test: /test
 - Result: /result/:name
 
 ## API
