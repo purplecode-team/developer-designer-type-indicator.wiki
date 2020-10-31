@@ -11,7 +11,11 @@
 
 ## API
 
-type: EI || TF || JP
+DB: type count
+각 타입별로 count를 저장함
+
+전체 테스트한 유저 수를 불러오는 api
+-> 각 테이블의 count를 더하기 
 
 질문지들을 받아오는 api
 ```json
@@ -28,9 +32,9 @@ questions: [
 서버에서 계산하는게 힘들다면 프론트에서 타입을 보내줘도 ok
 ```json
 data: {
-   "EI": 3,
-   "TF": 0,
-   "JP": 1
+   "EI": "E",
+   "TF": "T",
+   "JP": "J"
 }
 ```
 
