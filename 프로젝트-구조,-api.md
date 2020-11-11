@@ -1,8 +1,9 @@
 ## 프로젝트 구조 
 - pages: 최상단 컴포넌트 (Main, Test, Result.jsx) 
-- containers: main, test, result 
-- component: main, test, result 
- TestSelectionInput 폴더 - index.jsx, style.js
+- containers: main, test, result 폴더
+  - TestSelectionContainer.jsx
+- component: main, test, result 폴더 
+  - TestSelectionInput.jsx, TestTitle.jsx ... 
 
 ## 경로 
 - Main: /
@@ -17,19 +18,19 @@ DB: type count
 전체 테스트한 유저 수를 불러오는 api
 -> 각 테이블의 count를 더하기 
 
-질문지들을 받아오는 api
-```json
-questions: [
-   { 
-     "id": 1,
-     "type": "EI",
-     "question": "blah blah"
+DevQuestions/DesignerQuestions에서 질문지들을 받아오는 api
+```
+DevQuestions: [
+   "dev1" : {  
+     "question": "버스를 타고 가다가...",
+     "E": "벨을 누른다",
+     "I": "소심하게 그냥 앉아있는다"
     }
 ]
 ```
 
 결과를 서버에 보내는 api
-서버에서 계산하는게 힘들다면 프론트에서 타입을 보내줘도 ok
+
 ```json
 data: {
    "EI": "E",
